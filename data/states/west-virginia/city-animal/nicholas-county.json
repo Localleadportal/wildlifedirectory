@@ -1,0 +1,38 @@
+{
+ "Richwood": {
+  "groundhog-removal": {
+   "intro": "Richwood is a historic lumber town in the Cherry River valley, Monongahela National Forest slopes rising on every side, older homes terraced in a narrow mountain valley. Its groundhogs live on the terraces: burrows in the banks behind the mill-town streets, systems under the porches and outbuildings of the older homes, dens where a yard gives out to national-forest edge. A Richwood burrow in a terrace bank is a structural problem in a way a farm burrow is not — the bank is holding up the yard, sometimes the street — and the animal is moving soil out of it all season. The feeding side is the valley gardens, some of the most worked ground in Nicholas County, raided from burrows inside the fence line. Woodchucks are expressly authorized for control by licensed Wildlife Damage Control Agents in West Virginia, and mountain work is the full method: map the terrace system, trap it clear, backfill against the bank, and skirt the structures — because in a forest town, an open burrow is re-tenanted by a dispersing young groundhog before the summer is out.",
+   "extendedBody": "<h2>Terrace-bank burrows in Richwood</h2>\n<p>Richwood's terraced lots make the survey a level-by-level walk. The system usually has a bank mouth — often the main den, in the slope behind the house — and a structure mouth under the porch or shed, and the two connect through ground nobody can see. Live-trapping at the active mouths clears the animals; anything captured is liberated at the site of capture or handled as 58 CSR 41 directs, and off-site release needs a district biologist's approval in advance, so no Richwood groundhog gets hauled deeper into the national forest. The repair respects the bank: tunnels are excavated and backfilled with rock and compacted soil in lifts, so the terrace keeps its strength, and porch and shed footings get hardware cloth trenched at the base. A bank that has already begun to slump gets an honest word — the groundhog started it, but the repair may be earthwork beyond our shovels, and we will say so before we bill you for the animal half. Garden fences in the valley get the buried apron. Cleared in spring, a Richwood system usually stays cleared; the forest produces groundhogs every year, but a closed burrow on a terrace is one they pass on the way to easier ground.</p>",
+   "faqs": [
+    {
+     "q": "A groundhog burrow is hollowing the bank behind my Richwood home. How serious is that?",
+     "a": "On a terraced lot, serious enough to act on this season. The bank is holding your yard, and a burrow system removes soil from inside it all summer. We trap the system clear, then backfill the tunnels with rock and compacted soil in lifts to restore the bank. If the bank has already begun to slump, we will tell you honestly where our repair ends and earthwork begins."
+    },
+    {
+     "q": "Groundhogs raid my Richwood garden from inside the fence. How?",
+     "a": "The burrow is inside the fence line — usually under the garden shed or along the bank at the garden’s edge. The animal has to be trapped out and the burrow backfilled first; then a buried hardware-cloth apron at the fence line keeps the next one from digging in. A fence alone, against an inside burrow, just locks the groundhog in with the crop."
+    }
+   ],
+   "metaTitle": "Groundhog Removal in Richwood, WV | Terrace-Bank Burrows",
+   "metaDescription": "Groundhog burrows in a Richwood bank, porch, or garden? We trap the system and backfill the terrace in rock. Call for an inspection."
+  }
+ },
+ "Craigsville": {
+  "groundhog-removal": {
+   "intro": "Craigsville is a small rural community in the Nicholas County plateau country — older homes and farmhouses among wooded ridges, small creek bottoms, and farm clearings, with the Gauley River country to the north. Its groundhogs are clearing groundhogs: burrows under the farmhouse porches and barn footings, systems along the fence rows and creek banks, dens at the edge of the hay fields where the soil is deep and the clover is close. The damage is the farm list — a barn corner settling, a garden worked over nightly, burrow mouths in the pasture where a horse travels, a porch skirt dug through and a void opened under the floor. Woodchucks are expressly authorized for control by licensed Wildlife Damage Control Agents in West Virginia. Plateau farms are big enough that the job is triage as much as trapping: map every system on the clearing, clear the ones doing damage, and close them properly, because an open burrow in ridge farm country is a standing invitation to the next young animal dispersing along the creek bottoms in June.",
+   "extendedBody": "<h2>Clearing the damaging systems on Craigsville farms</h2>\n<p>We walk the whole clearing with you and grade the systems by damage — the barn system and the garden system are work, the quiet burrow at the far fence corner may honestly be left alone, and we will say which is which before a trap is set. Live-trapping at the active mouths clears the chosen systems; captured wildlife is liberated at the site of capture or handled as 58 CSR 41 directs, never relocated to a neighbor's ridge, and off-site release needs a district biologist's approval first. Repairs are farm repairs: tunnels under the barn excavated and packed with rock and compacted fill, porch footings skirted with hardware cloth trenched into the ground, garden fences aprons buried at the soil line, pasture mouths filled and marked until the grass knits over them. Creek-bank mouths get rock — a bottom burrow backfilled with loose soil is a burrow the next rain reopens. Timing is the farm calendar: spring clearing, before the young disperse through the bottoms, protects the garden for the whole season in one effort. A Craigsville farm cleared and closed in April is a farm we usually do not hear from in August.</p>",
+   "faqs": [
+    {
+     "q": "How many groundhog burrows on my Craigsville farm actually need clearing?",
+     "a": "Usually fewer than you have. We map every system on the inspection and grade them by damage — burrows undermining the barn, the porch, or raiding the garden are the work; a quiet system at the far fence line can often stay. Trapping the damaging systems and closing them properly is the honest job, and it costs less than a whole-farm campaign."
+    },
+    {
+     "q": "A burrow mouth opened in my Craigsville pasture. Is that an emergency?",
+     "a": "It is a same-week job. A burrow mouth in a horse or cattle pasture is a leg injury waiting on a wet morning. We trap the system, then fill and pack the mouths so the ground is solid, and mark them until the grass knits. If the system connects to the barn or a fence row, those mouths get mapped and closed in the same visit."
+    }
+   ],
+   "metaTitle": "Groundhog Removal in Craigsville, WV | Farm Systems",
+   "metaDescription": "Groundhog burrows under a Craigsville barn, porch, or pasture? We map the farm, clear the damaging systems, and close them. Call us."
+  }
+ }
+}
