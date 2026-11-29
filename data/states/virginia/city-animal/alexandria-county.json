@@ -1,0 +1,36 @@
+{
+ "Alexandria": {
+  "snake-removal": {
+   "intro": "Alexandria snake calls are urban-edge calls. The city's Potomac shoreline, its stream valleys — Four Mile Run, Holmes Run, Cameron Run — and the wooded parks threaded through the neighbourhoods hold a working snake population inside a dense city: black rat snakes in the gardens and occasional basements of Old Town and Del Ray, garter snakes in the planted edges, northern watersnakes on the runs and the river shore. And copperheads — statewide in Virginia, present in the city's rockier, wooded corners, in stone walls and woodpiles and the leaf litter of the stream-valley slopes. There are no cottonmouths in Alexandria and no rattlesnakes; the venomous question here is copperhead or not, and in a city of small gardens and close neighbours it is a question worth answering with an expert eye rather than a phone photo and a guess.",
+   "extendedBody": "<h2>Snake identification and removal in Alexandria's stream valleys</h2>\n<p>Most Alexandria calls end as education plus a short move. A rat snake in a Del Ray garden is the city's free rodent control, and once a homeowner knows what it is, it is usually welcome to stay at the garden's edge — or we move it the lawful short distance: Virginia's permit allows release within the same or an adjoining county, to suitable habitat, with the release landowner's written permission, reported to DWR. A copperhead in a stone wall or a woodpile near a walkway is captured with tools and released to rough ground under the same rule. Killing is neither the service nor legal practice for protected nongame snakes. The habitat pass is city-scaled: woodpiles off the ground and off the foundation, stone-wall gaps at paths pointed up, the stream-valley leaf litter pulled back from steps and gates, and rodent pressure — bird seed, pet food, trash — reduced, because Alexandria's snakes are following Alexandria's rats. Manage the edges and the encounters drop to the parks, where they belong.</p>",
+   "faqs": [
+    {
+     "q": "A long black snake is in our Old Town Alexandria garden. Should we call?",
+     "a": "That is a black rat snake — nonvenomous, an excellent climber, and the reason many Old Town gardens have no rat problem. It is protected and harmless to leave at the garden’s edge. Call us if it has gotten into a basement, a wall, or somewhere it cannot stay, and we will move it the short lawful distance. If the snake is patterned rather than black, keep your distance and call — copperheads are the patterned species to respect here."
+    },
+    {
+     "q": "Are copperheads really present inside Alexandria?",
+     "a": "Yes, in the right habitat — the wooded stream-valley slopes, rock walls, and wooded park edges. They are not common in mown, open ground and they avoid people, but a stone wall above Four Mile Run is textbook copperhead cover. Shoes and a flashlight after dark, care around woodpiles and rock edges, and no bare-hand gardening in deep leaf litter are the sensible habits. Any snake bite — pet or person — is an emergency-room or veterinarian call first, identification second."
+    }
+   ],
+   "metaTitle": "Snake Removal in Alexandria, VA | Urban Identification & Capture",
+   "metaDescription": "Snake in an Alexandria garden, basement, or stone wall? Rat snake or copperhead identified safely, captured, and lawfully released. Call us."
+  },
+  "mole-removal": {
+   "intro": "Mole calls in Alexandria are small-lot calls with city intensity: the gardens of Del Ray and Old Town, the lawns of the West End and the hills above the stream valleys, where one eastern mole in a small, irrigated, much-loved yard does visible damage out of all proportion to its size. Alexandria's soils help it — river-influenced loams in the low ground, and everywhere the deep, amended soil of a century of gardening, rich in earthworms and easy to tunnel. The runs stitch a whole garden in days, heaving seedlings, drying root zones, and ridging the one patch of lawn. The consolation of a small lot is completeness: a city garden has a finite run network, and trapping the travel tunnels along the fences and walkways can clear it entirely and keep it clear for seasons, especially where the neighbouring lots are paved, built, or already trapped out.",
+   "extendedBody": "<h2>Precision mole trapping on Alexandria's small lots</h2>\n<p>The survey takes minutes on a city lot: the straight runs along the fence lines, the walkway edges, and the garden borders are the travel tunnels, and the wandering ridges in the beds are feeding sign. We press marked sections flat, return the next day, and set traps only on the runs that reappear — usually two or three sets on an Alexandria lot — checked daily until a quiet week confirms the network is empty. Then the runs are collapsed and the beds levelled, and the garden goes back to its owner. Moles eat earthworms and grubs, not roots, and they are not a rabies concern; if bulbs are being eaten, that is voles riding the mole runs, and we will show you the sign and the separate fix. In the stream-valley neighbourhoods, where a lot backs onto wooded slope, we will be honest about the reservoir population across the fence — but even there, a cleared lot with collapsed runs is a lot a new mole must prospect from scratch, and most do not bother.</p>",
+   "faqs": [
+    {
+     "q": "How quickly can one mole be cleared from a Del Ray garden?",
+     "a": "Usually within one to two weeks of daily-checked trapping — small lots are finite, and a single mole’s travel runs are found and trapped fast. We verify with a full quiet week before calling it done, then collapse the runs so you can replant. If a fresh ridge appears months later, it is a new mole and a short job; call at the first ridge, not the tenth."
+    },
+    {
+     "q": "Our Alexandria yard backs onto a stream valley. Will moles just keep coming?",
+     "a": "The valley will keep sending prospects, yes — but a trapped-out lot with its runs collapsed is far less attractive than one with a ready-made tunnel network, and most prospects move on. Many valley-edge clients settle into a rhythm: a thorough clear-out, then a call at the first spring ridge while it is still one animal. That keeps the garden essentially mole-free for a modest, predictable effort."
+    }
+   ],
+   "metaTitle": "Mole Removal in Alexandria, VA | Small-Lot Garden Trapping",
+   "metaDescription": "A mole heaving your Alexandria or Del Ray garden? Travel-run trapping sized for small city lots, verified by a quiet week. Call us today."
+  }
+ }
+}
