@@ -5,9 +5,21 @@
   const animalList = (typeof stateAnimalLinks !== 'undefined' && stateAnimalLinks.length)
     ? stateAnimalLinks.slice(0, 6).map(l => l.plural.toLowerCase()).join(', ')
     : 'raccoons, squirrels, bats, rats, snakes';
-  const metaDesc = 'Wildlife removal across ' + stateName + ': ' + animalList + ' and more — out, sealed and cleaned up. Same-day service, open 24/7. Call ' + pro.phoneDisplay + '.';
-  const canonical = '/' + slug + '/';
   const P = present;
+  // Meta description built from the state's OWN overview copy (first
+  // sentence), not the old one-line template that differed only by state
+  // name (2026-12-23 indexing batch 1). Falls back to the template only
+  // when a state has no overview text.
+  const ovFirst = (stateInfo && Array.isArray(stateInfo.overview) && stateInfo.overview.length)
+    ? P.scrubVoice(String(stateInfo.overview[0])).replace(/<[^>]+>/g, '') : '';
+  const firstSentence = (ovFirst.match(/^.*?[.!?](?=\s|$)/) || [''])[0].trim();
+  const slice150 = ovFirst.slice(0, 150);
+  const metaBase = firstSentence.length >= 60 ? firstSentence
+    : (slice150.includes(' ') ? slice150.slice(0, slice150.lastIndexOf(' ')).trim() : slice150.trim());
+  const metaDesc = metaBase
+    ? metaBase.replace(/[.\s]+$/, '') + ' — same-day service, open 24/7. Call ' + pro.phoneDisplay + '.'
+    : 'Wildlife removal across ' + stateName + ': ' + animalList + ' and more — out, sealed and cleaned up. Same-day service, open 24/7. Call ' + pro.phoneDisplay + '.';
+  const canonical = '/' + slug + '/';
   const overview = (stateInfo && Array.isArray(stateInfo.overview)) ? stateInfo.overview.map(s => P.scrubVoice(s)) : [];
   const faqs = (stateInfo && Array.isArray(stateInfo.faqs)) ? stateInfo.faqs.slice(0, 5).map(f => ({ q: P.scrubVoice(f.q), a: P.scrubVoice(f.a) })) : [];
   const schemaObj = { "@context": "https://schema.org", "@graph": [

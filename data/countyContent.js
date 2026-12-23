@@ -2988,6 +2988,8 @@ const floridaContent = genericStateContent('Florida', 'FL',
   "Work is done under FWC Rule 68A-9.010 with the property owner’s authorization — Florida issues no nuisance-trapper license.");
 
 // ---- main dispatcher ----
+const { heroIntroFor } = require('./countyHeroIntros');
+
 function getCountyContent(stateName, countyName) {
   const stateData = stateRegistry[stateName];
   if (!stateData) return null;
@@ -2996,27 +2998,82 @@ function getCountyContent(stateName, countyName) {
   if (!county) return null;
 
   const s = stateData.state;
+  let out = null;
 
-  if (stateName === 'Delaware')      return delawareContent(countyName, county, s);
-  if (stateName === 'Connecticut')   return connecticutContent(countyName, county, s);
-  if (stateName === 'New Hampshire') return newHampshireContent(countyName, county, s);
-  if (stateName === 'Vermont')       return vermontContent(countyName, county, s);
-  if (stateName === 'Rhode Island')  return rhodeIslandContent(countyName, county, s);
-  if (stateName === 'Georgia')       return georgiaContent(countyName, county, s);
-  if (stateName === 'Tennessee')     return tennesseeContent(countyName, county, s);
-  if (stateName === 'Maine')         return maineContent(countyName, county, s);
-  if (stateName === 'Massachusetts') return massachusettsContent(countyName, county, s);
-  if (stateName === 'New Jersey')     return newJerseyContent(countyName, county, s);
-  if (stateName === 'New York')       return newYorkContent(countyName, county, s);
-  if (stateName === 'Pennsylvania')   return pennsylvaniaContent(countyName, county, s);
-  if (stateName === 'Maryland')       return marylandContent(countyName, county, s);
-  if (stateName === 'Virginia')       return virginiaContent(countyName, county, s);
-  if (stateName === 'West Virginia')  return westVirginiaContent(countyName, county, s);
-  if (stateName === 'North Carolina') return northCarolinaContent(countyName, county, s);
-  if (stateName === 'South Carolina') return southCarolinaContent(countyName, county, s);
-  if (stateName === 'Florida')        return floridaContent(countyName, county, s);
+  if (stateName === 'Delaware')      out = delawareContent(countyName, county, s);
+  else if (stateName === 'Connecticut')   out = connecticutContent(countyName, county, s);
+  else if (stateName === 'New Hampshire') out = newHampshireContent(countyName, county, s);
+  else if (stateName === 'Vermont')       out = vermontContent(countyName, county, s);
+  else if (stateName === 'Rhode Island')  out = rhodeIslandContent(countyName, county, s);
+  else if (stateName === 'Georgia')       out = georgiaContent(countyName, county, s);
+  else if (stateName === 'Tennessee')     out = tennesseeContent(countyName, county, s);
+  else if (stateName === 'Maine')         out = maineContent(countyName, county, s);
+  else if (stateName === 'Massachusetts') out = massachusettsContent(countyName, county, s);
+  else if (stateName === 'New Jersey')     out = newJerseyContent(countyName, county, s);
+  else if (stateName === 'New York')       out = newYorkContent(countyName, county, s);
+  else if (stateName === 'Pennsylvania')   out = pennsylvaniaContent(countyName, county, s);
+  else if (stateName === 'Maryland')       out = marylandContent(countyName, county, s);
+  else if (stateName === 'Virginia')       out = virginiaContent(countyName, county, s);
+  else if (stateName === 'West Virginia')  out = westVirginiaContent(countyName, county, s);
+  else if (stateName === 'North Carolina') out = northCarolinaContent(countyName, county, s);
+  else if (stateName === 'South Carolina') out = southCarolinaContent(countyName, county, s);
+  else if (stateName === 'Florida')        out = floridaContent(countyName, county, s);
 
-  return null;
+  // Authored per-county hero intros (data/countyHeroIntros.js) fill the gap
+  // where a builder wrote none — the city hub's lede otherwise falls back to
+  // one identical sentence site-wide. A builder's own heroIntro always wins.
+  if (out && !out.heroIntro) {
+    const authored = heroIntroFor(stateName, countyName);
+    if (authored) out.heroIntro = authored;
+  }
+  // Interim composed intro for counties still awaiting authored copy:
+  // assembled from the county's OWN researched fields (natural features,
+  // largest cities, species mix, state intrusion season) across four
+  // different structures, rotated by county — never one shared sentence.
+  if (out && !out.heroIntro) {
+    out.heroIntro = composedHeroIntro(stateName, countyName, county, s);
+  }
+  return out;
+}
+
+// Four structures, rotated deterministically by county name. Every content
+// slot is the county's own data; no slot is shared boilerplate beyond the
+// service close, which itself varies by structure.
+function composedHeroIntro(stateName, countyName, county, s) {
+  const cities = county.largest_cities || [];
+  // Only place-like feature names are safe in the sentence slots below;
+  // a few counties store a full clause as their first "feature".
+  const placeLike = f => typeof f === 'string' && f.split(/\s+/).length <= 6 && !/\b(is|are|was|were|has|have|runs|flows)\b/i.test(f);
+  const feats = (county.natural_features || []).filter(placeLike);
+  const wild = county.common_wildlife || [];
+  const cap1 = wild.length ? wild[0].charAt(0).toUpperCase() + wild[0].slice(1) : 'Wildlife';
+  // Stored species names are already mid-sentence-ready (proper adjectives
+  // like Norway / Eastern keep their capitals in the data).
+  const wildLow = wild;
+  const seat = county.county_seat;
+  // Season clause: first segment, cut at the "for …" / " during …" detail so
+  // what remains is a clean window like "February through April".
+  let seasonWin = (s.peak_intrusion_season || '').split(',')[0].trim();
+  seasonWin = seasonWin.split(/\s+for\s+|\s+during\s+/)[0].trim();
+  const seed = [...countyName].reduce((a, c) => a + c.charCodeAt(0), 0);
+  const v = seed % 4;
+  if (v === 0 && feats.length >= 2 && cities.length >= 3 && wild.length >= 3) {
+    return `${feats[0]} and ${feats[1]} keep ${countyName} stocked with wildlife — and ${cities[0]}, ${cities[1]}, and ${cities[2]} sit right in the middle of it. ${cap1}, ${wildLow[1]}, and ${wildLow[2]} are the calls we run most. We get them out humanely, seal how they got in, and clean up what they left behind.`;
+  }
+  if (v === 1 && seasonWin && wild.length >= 2) {
+    return `The busy season in ${countyName} runs ${seasonWin} — but with ${wildLow[0]} and ${wildLow[1]} active in every season, ${seat}-area homes never really get a month off. When something moves into the attic, chimney, or crawlspace, we remove it, seal the entries in steel, and sanitize the space it fouled.`;
+  }
+  if (v === 2 && feats.length >= 2 && cities.length >= 3 && wild.length >= 3) {
+    return `From ${seat} out to ${cities[1]} and ${cities[2]}, ${countyName} homes sit between ${feats[0]} and ${feats[1]} — prime habitat for ${wildLow[0]}, ${wildLow[1]}, and ${wildLow[2]}. One call and a licensed local operator handles the removal, the sealing, and the cleanup.`;
+  }
+  if (wild.length >= 2) {
+    const shortFeat = feats.find(f => f.split(/\s+/).length <= 3);
+    const drawn = shortFeat
+      ? `both drawn in by the ${shortFeat} side of the county`
+      : `the two animals ${seat}-area homeowners call us about most`;
+    return `Scratching overhead, droppings in the attic, a burrow under the shed — in ${countyName} those usually mean ${wildLow[0]} or ${wildLow[1]}, ${drawn}. We confirm the animal first, remove it humanely, then seal the house so the next one can't follow.`;
+  }
+  return `${cap1} lead the wildlife calls in ${countyName}, where ${seat} is the county seat and ${cities.slice(0, 3).join(', ')} anchor the population. We remove the animals humanely, seal the entries they used, and clean up behind them — licensed, insured, and available 24/7.`;
 }
 
 module.exports = { getCountyContent };
